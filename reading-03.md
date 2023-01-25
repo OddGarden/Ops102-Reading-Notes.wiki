@@ -6,5 +6,6 @@
 ## What is the “Power On Self Test”?
 > The power supply will run a self test when turned on. POST will make sure all the components are compatible, connected and that there are no existing errors. If everything checks off it will invoke BIOS to begin the booting process. 
 ## What is the CMOS?
-
+CMOS is an intergrated circuit that is used by a computer to store critical data that an OS needs  during the booting process.
 ## What is the CMOS battery?
+CMOS battery is a battery that keeps running even after a computer is switched off in order for the CMOS chip to retain it's data that is vital for an OS during the booting process. 
