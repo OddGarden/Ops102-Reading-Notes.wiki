@@ -1,4 +1,6 @@
 # [WikiHow - How to Build a PC](https://www.wikihow.com/Build-a-Computer):
+> I think this article is important because understanding the basics of a computer can only make a user stronger. I used to rely on the sales person at best buy to guide me through the process of finding the best fit computer for my uses. Once I found the model I liked (apple products) I have never ventured to using or purchasing a different product. Being able to identify what specs I need for my computer means I no longer need to take a guess. I probably won't be jumping to upgrade my computer each time but having the familiarity with these pieces gives me some flexibility when finding a useful product in the futher. 
+
 ## Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 > The choice between more cores or higher speed depends on how a user intends to use the computer. Having high speed means that the computer will be able to load and interact with a single application quickly. On the other hand, having more core means having the ability to run multiple application but at a reduced speed. At the very least a CPU will have 2 cores. Depending on the need, consumer CPUs can at time have upto 12 cores.
 ## What details are you looking for when finding a motherboard which fits your processor?
