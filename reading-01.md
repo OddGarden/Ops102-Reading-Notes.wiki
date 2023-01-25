@@ -1,4 +1,5 @@
 # Case Study: [China’s Spy Chip](https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies)
+> The world is a scary place as it is. The idea that outside entities can manipulate hardware that we use day to day makes it even more concerning. I believe this article is important because it provides the regular person visibility on information that is typically kept away from the public. For me, this article was an eye opener. When I thought of hacking, I thought of software hacking. Of course hollywood has portryed harware hacking but it always seemed so far fetched. The article shows that hardware hacking is not just in movies. 
 ## How is a hardware hack different than a software hack?
 > A hardware hack is essentially the alteration of a piece of existing hardware to utilize it in a way that was not proposed. 
 A software have is the unauthorised access to or control over computer network security systems for some illicit purpose
