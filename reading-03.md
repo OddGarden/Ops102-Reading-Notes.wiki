@@ -4,5 +4,7 @@
 ## Use analogies from your previous background to explain what happens during the booting process?
 > When a computer is turned on the CPU will attempt to run first-program. This first-program is the booting process. BIOS will be initiated. BOIS will first check the functionality of key components (power supply, RAM, drives). If everything is connected correctly it will retrieve the user settings from CMOS. From there BIOS will execute and load the OS to the RAM. 
 ## What is the “Power On Self Test”?
+> The power supply will run a self test when turned on. POST will make sure all the components are compatible, connected and that there are no existing errors. If everything checks off it will invoke BIOS to begin the booting process. 
 ## What is the CMOS?
+
 ## What is the CMOS battery?
