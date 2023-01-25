@@ -11,3 +11,12 @@
 * Motherboard: This ties everything together at one spot so that the different parts of the computer can communicate. 
 * RAM: This is temporary storage like short term memory. The CPU is about to get access to data quicker from RAM without having to request it everytime from the storage device.
 * Storage device: This is where all data is stored, proted or extracted from. 
+* Chassis Fan: A small fan that make sure the computer stays cool at all times otherwise key parts like the CPU could burn out.
+* Case: It's just a case that encloses all the parts of a computer.
+* Power supply: It's a source of electricity that the computer needs in order to operate
+* CD/DVD/ROM drive: It is how you can read or write data to CD or DVDs
+* PCI/PCIe: this is a point of connection between peripheral components and the motherboard. For example, if you want to upgrade the graphics for a better video game experience, you would use this connections to add on more hardware. 
+
+## Things I want to know more about
+> I am curius about PCI/PCIe and would like to explore upgrading my labkit using these connections. I also would like to understand if there are limitation on how much RAM or storage device that the motherboard can handle. What would happen if upgrades go beyond the ability of a motherboard. I am also curious on how different a consumer computer differs from a super computer. 
+
