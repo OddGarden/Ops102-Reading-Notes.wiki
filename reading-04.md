@@ -8,3 +8,7 @@
 >The GNOME Shell is a graphical shell of the GNOME desktop environment. This is how to find and organize windows.
 ## How do I install software from the command line?
 >Ubuntu uses APT, since all ubuntu packages reside in a repository all you have to do to install software is to open a terminal and type "sudo apt-get install <package name>"
+## Things I want to know more about
+* What are the most common applications needed to run Ubuntu day to day
+* What make Ubuntu stand out from other OS
+* Since all the packages are repositories, how to identify safe to install packages
