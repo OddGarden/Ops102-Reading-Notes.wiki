@@ -5,6 +5,10 @@
 ## What did Linksys sell before routers?
 ## When did Linksys preview their first consumer router?
 ## Who suggested to name it a “router”?
+>Bill Gates
 ## What happened when Cisco replaced the Linux-based firmware with the VxWorks platform?
 ## Why doesn’t the WRT54GL model need to be modified to abide by the new FCC rules?
+> The rule affect only the 5GHz band. WRT54GL model uses 2.4GHz and as such does not need to be modified
 ## Does the WRT54GL model still get updates from Linksys?
+## Things I want to know more about
+* How to setup hotspots
