@@ -1,3 +1,4 @@
+# Fascinating history: What one home router can do - [The WRT54GL](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
 ## What makes the Linksys WRT54GL famous?
 ## Given it’s age, why do people continue to buy the Linksys WRT54GL?
 ## What does the “WRT54GL” stand for in the name?
