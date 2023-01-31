@@ -1,4 +1,6 @@
+
 # [SSH Protocol](https://www.ssh.com/ssh/protocol/)
+> I am familiar with SSH having done some development work; however I have never dived deeper into the functionality of SSH. This article is very dense and provides a breakdown in simple terms such that I wasn't lost in too much lingo. It will take some time to fully grasp the inner working of SSH but just by reading through some of the content, this is not only a very useful tool but a handy tool to master. 
 
 ## What is the Secure Shell (SSH) Protocol?
 > SSH is a software package that enables secure system administration and file transfers over insecure networks. 
@@ -16,6 +18,7 @@
 
 
 # [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
+> I have used MS RDP for work. I like that it is so simple to setup a connection. It definately makes working from home alot easier. While I do like it, I also have been in a situation where my RDP session was lost and the only way to get the connection back was to reboot the remote device. 
 
 ## What is Windows Remote Desktop Connection?
 > The Windows Remote Desktop Connection tool gives users the ability to connect to a remote Windows PC or server over the internet or on a local network, giving them full access to the tools and software installed on it. machine.
@@ -25,3 +28,4 @@
 >The Remote Desktop Protocol (RDP) operates over TCP port 3389.
 
 ## Things I want to know more about
+> How to setup my own VPN at home.
