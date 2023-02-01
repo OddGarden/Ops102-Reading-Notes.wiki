@@ -28,3 +28,4 @@
         sudo dd if=/dev/dvd of=/path/image.iso
 
 ## How do you mount an ISO file?
+> Openthe file with a "disc emulator". Choose a drive letter that the ISO file should represent. Even though this drive letter is a virtual drive, Windows sees it as a real one, and you can use it as such, too.
