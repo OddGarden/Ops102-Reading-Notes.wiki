@@ -26,3 +26,5 @@
 > It is a Microsoft-approved way of using Command Prompt and PowerShell within the same tool. It is a single program that provides developers with quick access to the cmd/powershell tools and more.
 
 ## Things I want to know more about
+> * Are the cmd commands the same as the powershell or terminal commands?
+> * Why are the cmd cmds different from those of mac/linux?
