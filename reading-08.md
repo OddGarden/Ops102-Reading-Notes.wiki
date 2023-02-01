@@ -1,4 +1,5 @@
 # [What is an ISO file?](https://www.lifewire.com/iso-file-2625923):
+> It was interesting to learn how "burning" a CD  still has a place in tech today. While it is files rather than an actual CD, I was impressed at how quick and simple a process it is now. 
 ## What is an ISO File?
 > It is a file where the contents of the file is a duplicate of something useful provided it can be open and executed. 
 ## How do you write an ISO file to a CD, DVD, or removable media (like a thumb drive)?
@@ -28,4 +29,9 @@
         sudo dd if=/dev/dvd of=/path/image.iso
 
 ## How do you mount an ISO file?
-> Openthe file with a "disc emulator". Choose a drive letter that the ISO file should represent. Even though this drive letter is a virtual drive, Windows sees it as a real one, and you can use it as such, too.
+> Open the file with a "disc emulator". Choose a drive letter that the ISO file should represent. Even though this drive letter is a virtual drive, Windows sees it as a real one, and you can use it as such, too.
+
+## Things I want to know more about
+> * How do you know when an ISO file has been compromised?
+> * Can ISO files get corrupted?
+> * Is it possible to install Windows OS to a local mac computer? 
